@@ -1,0 +1,58 @@
+/* ===== Reset CSS Moderno ===== */
+
+/* 1. Remove margens e paddings padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Garante que imagens e mídias não ultrapassem o container */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 3. Remove estilos padrão de listas */
+ul, ol {
+  list-style: none;
+}
+
+/* 4. Remove sublinhado e cor padrão de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 5. Garante tipografia consistente */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: system-ui, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* 6. Remove estilos padrão de botões e inputs */
+button, input, textarea, select {
+  font: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+/* 7. Garante que elementos ocupem largura total */
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+h1, h2, h3{
+    text-align: center;
+}
+img{
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    border-radius: 30px;
+}
